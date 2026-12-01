@@ -1,6 +1,6 @@
 # Русификатор Rage in Peace (v1.0)
 
-![Rage in Peace — Русификатор](docs/screenshots/01_main_menu.png)
+![Rage in Peace - Русификатор](docs/screenshots/01_main_menu.png)
 
 Полный русский перевод текста, шрифтов и ключевых элементов интерфейса для **Rage in Peace** (Steam / GOG, Windows и Steam Deck).
 
@@ -50,7 +50,5 @@
 
 Словари перевода открыты в папке [`translations/`](translations/) под лицензией MIT - можно предложить правку через [форму Issue](.github/ISSUE_TEMPLATE/translation_fix.md) или PR прямо в браузере.
 
-## Ссылки
-
-- Страница игры: https://neoru-droid.github.io/games/rage-in-peace/
-- Новости и обновления: https://t.me/neoru_droid
+Перевод сделан с помощью нейросети и проверен в игре.
+Обсуждение перевода в Steam: https://steamcommunity.com/app/658690/discussions/0/562549124100069359/
