@@ -51,4 +51,6 @@
 Словари перевода открыты в папке [`translations/`](translations/) под лицензией MIT - можно предложить правку через [форму Issue](.github/ISSUE_TEMPLATE/translation_fix.md) или PR прямо в браузере.
 
 Перевод сделан с помощью нейросети и проверен в игре.
-Обсуждение перевода в Steam: https://steamcommunity.com/app/658690/discussions/0/562549124100069359/
+
+- [Страница перевода](https://neoru-droid.github.io/games/rage-in-peace/)
+- [Обсуждение перевода в Steam](https://steamcommunity.com/app/658690/discussions/0/562549124100069359/)
